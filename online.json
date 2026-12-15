@@ -1,11 +1,11 @@
 {
-    "version":  "0.0.1.2",
+    "version":  "0.1.2.0",
     "min_version":  "0.0.0",
     "update_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases",
     "maintenance":  false,
     "message":  "",
-    "download_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.0.1.2/bug.fix.v0.0.1.2.zip",
-    "sha256":  "9b999431925b3387802f4b2a9b90451bdab3d9c1ea145b4e3cac6cdab6e0e108",
+    "download_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.2.0/bug.fix.v0.1.2.0.zip",
+    "sha256":  "0531161955e0afed77111ce9e7ff70025cdc09ba604d144bf39d533eda807988",
     "news":  [
 
              ],
@@ -14,31 +14,31 @@
                       "name":  "audiogroup_bgm.dat",
                       "sha256":  "b166b5059f93dd413958f01c7602de2586fbabf36f0cc9cdf53a4a1efa415e91",
                       "size":  6207551,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.0.1.2/audiogroup_bgm.dat"
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.2.0/audiogroup_bgm.dat"
                   },
                   {
                       "name":  "bgm_ALTER_EGO.ogg",
                       "sha256":  "526afd2ab039726d0581e7afa54d4405973b9ae6e8bd1deb1ed99c88a2b6acad",
                       "size":  2272266,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.0.1.2/bgm_ALTER_EGO.ogg"
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.2.0/bgm_ALTER_EGO.ogg"
                   },
                   {
                       "name":  "BLANK GAME2.exe",
                       "sha256":  "a6dd787945143dbc1dd616be7da55bec5950f36d05c289d44af4c74a9fc98eda",
                       "size":  8032256,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.0.1.2/BLANK.GAME2.exe"
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.2.0/BLANK.GAME2.exe"
                   },
                   {
                       "name":  "data.win",
                       "sha256":  "6dd617fe852652836a21f8e891e662bee4010528558af9951a75c54a371bfab5",
                       "size":  231474367,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.0.1.2/data.win"
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.2.0/data.win"
                   },
                   {
                       "name":  "options.ini",
                       "sha256":  "8a8a8276fdcc014544dc5851bfd7986def326d2b6a5243d55c5da8e32531cafc",
                       "size":  27,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.0.1.2/options.ini"
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.2.0/options.ini"
                   }
               ]
 }
