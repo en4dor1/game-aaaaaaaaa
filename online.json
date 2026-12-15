@@ -1,11 +1,11 @@
 {
-    "version":  "0.0.9.9",
+    "version":  "0.0.9.10",
     "min_version":  "0.0.0",
     "update_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases",
     "maintenance":  false,
     "message":  "",
-    "download_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.0.9.9/bug.fix.v0.0.9.9.zip",
-    "sha256":  "94ae1f073af682944fc1f1be003ff3eaa656efbff72e3598acf204c002fe9e08",
+    "download_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.0.9.10/bug.fix.v0.0.9.10.zip",
+    "sha256":  "495e01e4725de0ae726ac9fa4fafaaca3b51216afb577607a500034b65a2adee",
     "news":  [
 
              ]
