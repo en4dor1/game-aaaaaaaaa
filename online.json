@@ -1,18 +1,12 @@
-download_url:
-"https://github.com/en4dor1/game-aaaaaaaaa/releases/download/gai/bug.fix.v0.0.9.7.zip"
-maintenance:
-false
-message:
-""
-min_version:
-"0.0.0"
+{
+    "version":  "0.0.9.9",
+    "min_version":  "0.0.0",
+    "update_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases",
+    "maintenance":  false,
+    "message":  "",
+    "download_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.0.9.9/bug.fix.v0.0.9.9.zip",
+    "sha256":  "94ae1f073af682944fc1f1be003ff3eaa656efbff72e3598acf204c002fe9e08",
+    "news":  [
 
-▶
-news:
-[0]
-sha256:
-""
-update_url:
-"https://github.com/en4dor1/game-aaaaaaaaa/releases"
-version:
-"0.0.9.7"
+             ]
+}
