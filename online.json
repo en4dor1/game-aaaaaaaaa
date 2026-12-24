@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.3.0",
+    "version":  "0.1.4.0",
     "min_version":  "0.0.0",
     "update_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases",
     "maintenance":  false,
     "message":  "",
-    "download_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.3.0/bug.fix.v0.1.3.0.zip",
-    "sha256":  "aee6926eb89d1de6d342322f9e0c504b8fd70ef8258573cb6e8818f9d9e4071b",
+    "download_url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bug.fix.v0.1.4.0.zip",
+    "sha256":  "b1a21e9484393265cec02a45ee902f04cbaffc0931c34f508884ba04ac997ffd",
     "news":  [
                  {
                      "id":  1,
@@ -20,31 +20,187 @@
                       "name":  "audiogroup_bgm.dat",
                       "sha256":  "b166b5059f93dd413958f01c7602de2586fbabf36f0cc9cdf53a4a1efa415e91",
                       "size":  6207551,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.3.0/audiogroup_bgm.dat"
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/audiogroup_bgm.dat"
                   },
                   {
                       "name":  "bgm_ALTER_EGO.ogg",
                       "sha256":  "526afd2ab039726d0581e7afa54d4405973b9ae6e8bd1deb1ed99c88a2b6acad",
                       "size":  2272266,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.3.0/bgm_ALTER_EGO.ogg"
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_ALTER_EGO.ogg"
+                  },
+                  {
+                      "name":  "bgm_Corruption_void.ogg",
+                      "sha256":  "a083ba7a5bcde5b1ec6bba30dce580ba6d711f142f6c43310fff380f64ca69d3",
+                      "size":  1598785,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_Corruption_void.ogg"
+                  },
+                  {
+                      "name":  "bgm_deck.ogg",
+                      "sha256":  "b557f2366c9b0358408bbf231789c0c87745e63e3e398421f9e4b2544169a8e5",
+                      "size":  2172672,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_deck.ogg"
+                  },
+                  {
+                      "name":  "bgm_edgeedge.ogg",
+                      "sha256":  "2dfc6d9a5883a5f8faa0436ead16132786c1c8b266d0e7791698dc39d1a980b1",
+                      "size":  2515251,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_edgeedge.ogg"
+                  },
+                  {
+                      "name":  "bgm_gacha.ogg",
+                      "sha256":  "06995da5d031bede90f6fee2e52d4fd5b1f105c929a166f33ad08bc8c9958496",
+                      "size":  1600599,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_gacha.ogg"
+                  },
+                  {
+                      "name":  "bgm_Infinite_Strife.ogg",
+                      "sha256":  "3594e1a8fd2e3d326374eabe6ec336b57d6ea5a3549b38c9824b0d5931040312",
+                      "size":  2383264,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_Infinite_Strife.ogg"
+                  },
+                  {
+                      "name":  "bgm_justicetaleP1.ogg",
+                      "sha256":  "a85fce5cc4d50a59670ecc4a9773831e7a686d1784b9f04a6815a0ae15546286",
+                      "size":  2012392,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_justicetaleP1.ogg"
+                  },
+                  {
+                      "name":  "bgm_justicetaleP2.ogg",
+                      "sha256":  "55f49a3a06bfb03f30198408c7cdfd2b7177e6f4f7cf2297b8d082f89b8558cc",
+                      "size":  1748116,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_justicetaleP2.ogg"
+                  },
+                  {
+                      "name":  "bgm_justicetale_SiP2.ogg",
+                      "sha256":  "9a0648ba1b212eb580f9d3d3bce3b0393393d6bc1176e73176c77085679920c9",
+                      "size":  1726716,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_justicetale_SiP2.ogg"
+                  },
+                  {
+                      "name":  "bgm_menu.ogg",
+                      "sha256":  "d19d07a9ff8229fab2d1127c165914eb59dc5c85d469230057cd297d0cda901c",
+                      "size":  1464558,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_menu.ogg"
+                  },
+                  {
+                      "name":  "bgm_Necrozma.ogg",
+                      "sha256":  "b11f3c1b8de808f8a060d88b64fbe7b22959d646385b950a9dc8c2e0f4ab4d7b",
+                      "size":  2941078,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_Necrozma.ogg"
+                  },
+                  {
+                      "name":  "bgm_sorugareorunaara.ogg",
+                      "sha256":  "a441e36355edc68baf49897315d6e60ad22d443807ea04c26c664390bcf3d29f",
+                      "size":  2693779,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_sorugareorunaara.ogg"
+                  },
+                  {
+                      "name":  "bgm_soubi.ogg",
+                      "sha256":  "00161a205442a96e92f9a3bd9ec4f667c49f4b8fa71ce648e76efb61af825c8a",
+                      "size":  1451910,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_soubi.ogg"
+                  },
+                  {
+                      "name":  "bgm_stage.ogg",
+                      "sha256":  "de5fd8982ff2375af93dd51a59721ef1a19c8f56a7ded3ec0cd730c49b2526bb",
+                      "size":  770687,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_stage.ogg"
+                  },
+                  {
+                      "name":  "bgm_story.ogg",
+                      "sha256":  "aa70285be3216ffba561b17ff149b6282c5a8f3257ed76e0486e71fb94e26638",
+                      "size":  1902079,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_story.ogg"
+                  },
+                  {
+                      "name":  "bgm_story_battle.ogg",
+                      "sha256":  "62bade7733de6a8ffabd56a538c219cf0a10ca30a0079a70bf8065580c162621",
+                      "size":  3658036,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_story_battle.ogg"
+                  },
+                  {
+                      "name":  "bgm_story_doukutu.ogg",
+                      "sha256":  "8f0f7aba7a5b678d2faefffb3655e907b0cfa3a54020fc01d0f93c51af817a05",
+                      "size":  854130,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_story_doukutu.ogg"
+                  },
+                  {
+                      "name":  "bgm_story_field.ogg",
+                      "sha256":  "8a21d0d725441c423513a5b63181a411f380b5302c75fa04731beac603762e90",
+                      "size":  1579176,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_story_field.ogg"
+                  },
+                  {
+                      "name":  "bgm_story_mystery.ogg",
+                      "sha256":  "b7581801aa68f2c8cef00379aec9f80f8bd26fa4af011134bf31daa2b0da8bbc",
+                      "size":  1831561,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_story_mystery.ogg"
+                  },
+                  {
+                      "name":  "bgm_story_room.ogg",
+                      "sha256":  "85fa4ff37de1353e64819fbc73e4cbcdb9c14dd160564d9e1d4a17d704f0f608",
+                      "size":  3338442,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_story_room.ogg"
+                  },
+                  {
+                      "name":  "bgm_story_town.ogg",
+                      "sha256":  "28b3eea84231e2dd0e9a9e7ae7afad79b8dbfdbfa85d13d0a60a5f2d39bb5760",
+                      "size":  5424440,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_story_town.ogg"
+                  },
+                  {
+                      "name":  "bgm_Synthesis.ogg",
+                      "sha256":  "daa6c81c368aad14a884428ad812be2af860525c170203e3f8bb235f205bed47",
+                      "size":  3418747,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_Synthesis.ogg"
+                  },
+                  {
+                      "name":  "bgm_TestifyVoid.ogg",
+                      "sha256":  "f6bf9cd36e7bb8e86641efd750aa950447bb67af3489421e82ed3a597ded6a8e",
+                      "size":  1659297,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_TestifyVoid.ogg"
+                  },
+                  {
+                      "name":  "bgm_trena.ogg",
+                      "sha256":  "c75c3ff9ebe2dfd61d7b9c2c48049d2bf7e3ca9b100c0ff386db9a499cb1c2ac",
+                      "size":  1448362,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_trena.ogg"
+                  },
+                  {
+                      "name":  "bgm_Ultra_Necrozma.ogg",
+                      "sha256":  "0f6b2d7ca2fc26c252db5dad02c5fb7b8f393cac7ce1fa27462307b3f1b68d7f",
+                      "size":  2896536,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/bgm_Ultra_Necrozma.ogg"
                   },
                   {
                       "name":  "BLANK GAME2.exe",
-                      "sha256":  "4c1b05e53cb387dbba7d8067663a0b373968cfef619c88381072738198e0cdff",
-                      "size":  8032256,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.3.0/BLANK.GAME2.exe"
+                      "sha256":  "9d7acf74fb3fb2fbf79c38054dc67aa19e3eed487f2b2119aa3d89f102925269",
+                      "size":  7898624,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/BLANK.GAME2.exe"
                   },
                   {
                       "name":  "data.win",
-                      "sha256":  "bc3f8f22a66fd72ba28bcb53e503b733ce4f12931fee9e71930a3cb294325deb",
-                      "size":  239563955,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.3.0/data.win"
+                      "sha256":  "bfb0bba24e09b2966d53d82ae349152a4220c613d49f1307ce49367f4e6495ab",
+                      "size":  169527535,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/data.win"
                   },
                   {
                       "name":  "options.ini",
                       "sha256":  "8a8a8276fdcc014544dc5851bfd7986def326d2b6a5243d55c5da8e32531cafc",
                       "size":  27,
-                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.3.0/options.ini"
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/options.ini"
+                  },
+                  {
+                      "name":  "snd_Mirrorreverison.ogg",
+                      "sha256":  "6728fd0850567fc90a244df13d5e619154c408654a8dba403369b9ab58096662",
+                      "size":  3047547,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/snd_Mirrorreverison.ogg"
+                  },
+                  {
+                      "name":  "snd_pun.ogg",
+                      "sha256":  "f69e0dd6106eaa9e0d5f78da1ebb050091297a3c79c6cd5788658145ad727a05",
+                      "size":  3159967,
+                      "url":  "https://github.com/en4dor1/game-aaaaaaaaa/releases/download/v0.1.4.0/snd_pun.ogg"
                   }
               ]
 }
